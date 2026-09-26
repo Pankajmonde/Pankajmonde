@@ -18,9 +18,7 @@
 
 </div>
 
-<div align="center">
-<img alt="coding" width="480" src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif">
-</div>
+
 
 <h3 align="center">Languages and Tools:</h3>
 <p align="center">
