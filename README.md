@@ -37,11 +37,16 @@
 <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="git" width="40" height="40"/> </a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pankajmonde&show_icons=true&locale=en&layout=compact" alt="pankajmonde" /></p>
+
 
 <br clear="left"/>
 
-<h3 align="left">Contribution Graph:</h3>
+### 📅 Activity Forecast
+
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pankajmonde&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9" width="100%" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=pankajmonde&theme=github-dark" alt="Pankaj Monde Contribution Activity" width="100%" />
 </p>
+
+---
+
+
