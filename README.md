@@ -7,7 +7,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/B.E.-Computer%20Engineering-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white" />
-<img src="https://img.shields.io/badge/CGPA-8.17-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" />
+<img src="https://img.shields.io/badge/CGPA-8.07-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" />
 <img src="https://img.shields.io/badge/Location-Navi%20Mumbai%2C%20India-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 <br/><br/>
